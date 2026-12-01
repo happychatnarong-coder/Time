@@ -7,3 +7,22 @@
 .timer-stage.is-rest .phase-chip{color:var(--lime);background:#18200b;border-color:#526b17}
 .timer-stage.is-rest .phase-chip i{background:var(--lime);box-shadow:0 0 9px #b5e51d88}
 .timer-stage.is-rest .dial-progress{stroke:var(--lime);filter:drop-shadow(0 0 5px #b5e51d55)}
+
+/* Full-screen session control */
+.panel-actions{display:flex;align-items:center;gap:8px}
+.focus-btn{background:#181d24;border:1px solid #303640;padding:9px 11px;border-radius:3px;display:flex;align-items:center;gap:8px;color:#b9bec7;font-size:9px;letter-spacing:1px}
+.focus-btn:hover{border-color:var(--lime);color:var(--lime)}
+.app-shell.focus-mode .topbar,.app-shell.focus-mode .hero,.app-shell.focus-mode .tabs,.app-shell.focus-mode .side-panel,.app-shell.focus-mode footer{display:none!important}
+.app-shell.focus-mode{max-width:none;width:100%;padding:0}
+.app-shell.focus-mode main{width:100%;margin:0}
+.app-shell.focus-mode .workspace{display:block;margin:0}
+.app-shell.focus-mode .timer-panel{position:fixed;inset:0;z-index:9999;width:100vw;height:100dvh;min-height:100vh;border:0;border-radius:0;padding:clamp(18px,4vw,56px);display:flex;flex-direction:column;justify-content:center;overflow:auto;background:#0b0e13}
+.app-shell.focus-mode .panel-head{width:100%;max-width:1000px;margin:0 auto 18px}
+.app-shell.focus-mode .timer-stage{width:100%;max-width:1000px;margin:0 auto;flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0}
+.app-shell.focus-mode .dial-wrap{width:min(48vh,440px,65vw);height:min(48vh,440px,65vw);margin:clamp(10px,3vh,28px) auto}
+.app-shell.focus-mode .dial-center strong{font-size:clamp(88px,14vw,150px)}
+.app-shell.focus-mode .controls{width:100%;max-width:1000px;margin:22px auto 0;grid-template-columns:64px 1fr 64px}
+.app-shell.focus-mode .main-control{min-height:62px;font-size:14px}
+.app-shell.focus-mode .reset-btn{min-height:62px}
+.app-shell.focus-mode .control-hint{margin-top:16px}
+@media(max-width:560px){.panel-actions{gap:5px}.focus-btn,.sound-btn{padding:8px 7px;font-size:7px;gap:5px}.app-shell.focus-mode .timer-panel{padding:14px 12px}.app-shell.focus-mode .dial-wrap{width:min(42vh,76vw);height:min(42vh,76vw)}.app-shell.focus-mode .dial-center strong{font-size:clamp(76px,19vw,112px)}.app-shell.focus-mode .timer-stage{padding:12px 10px}.app-shell.focus-mode .controls{grid-template-columns:48px 1fr 48px;gap:7px}.app-shell.focus-mode .main-control{padding:12px 8px;font-size:10px}}
